@@ -1,7 +1,7 @@
 # Welcome to Nighter Development
 
 
-[![Discord](https://img.shields.io/discord/1303749220842340412?color=7289DA&label=Discord&logo=discord&logoColor=white)](https://discord.com/invite/FJN7hJKPyb)
+[![Discord](https://img.shields.io/discord/1299353023532896296?color=7289DA&label=Discord&logo=discord&logoColor=white)](https://discord.com/invite/FJN7hJKPyb)
 [![Mail](https://img.shields.io/badge/Contact-notnighter@gmail.com-blue)](mailto:notnighter@gmail.com)
 
 ## About
