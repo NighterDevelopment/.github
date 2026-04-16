@@ -8,8 +8,8 @@
 
 We're a team of Minecraft developers creating high-quality, open source plugins for the community. Our focus is on performance, clean code, and solving real problems that server owners face.
 
-## Our Services & Projects
+## Services & Projects
 ### Services
-- Spigot/Paper/Folia plugin development
+- Paper/Folia plugin development
 ### Our Projects
-- [SmartSpawner](https://modrinth.com/plugin/smart-spawner-plugin) - GUI-based spawner management with economy integration and Folia support
+- [SmartSpawner](https://modrinth.com/plugin/smartspawner) - GUI-based spawner management with economy integration and Folia support
